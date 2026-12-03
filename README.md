@@ -70,15 +70,22 @@ Route yang benar-benar tersedia bergantung pada file modul dan daftar `$routes` 
 
 ## Langkah Pengujian
 1. Jalankan `mobil.php`; periksa informasi mobil pertama dan kedua serta perubahan warna mobil pertama.
-    ![gambar1](SS/hasil1.png)
+    ![gambar](SS/hasil1.png)
 3. Jalankan `mahasiswa.php`; periksa tiga object mahasiswa dan perubahan program studi pada object yang dipilih.
-4. Jalankan halaman penggunaan `Form`; uji field text, email, password, radio, select, checkbox, dan textarea sesuai implementasi.
-5. Uji koneksi database dan pastikan pesan koneksi berhasil muncul.
-6. Uji operasi CRUD pada aplikasi yang diintegrasikan: tambah, tampil, ubah, dan hapus data.
-7. Akses route artikel/index dan artikel/tambah.
-8. Uji route artikel/ubah sesuai implementasi.
-9. Akses route yang tidak terdaftar `/admin/rahasia`; aplikasi seharusnya menampilkan halaman 404.
-10. Periksa kembali navigasi, template, tampilan, dan data di database.
+    ![gambar](SS/hasil3.png)
+5. Jalankan halaman penggunaan `Form`; uji field text, email, password, radio, select, checkbox, dan textarea sesuai implementasi.
+   ![gambar](SS/hasil4.png)
+7. Uji koneksi database dan pastikan pesan koneksi berhasil muncul.
+   ![gambar](SS/hasil8.png)
+9. Uji operasi CRUD pada aplikasi yang diintegrasikan: tambah, tampil, ubah, dan hapus data.
+    ![gambar](SS/hasil6.png)
+11. Akses route artikel/index dan artikel/tambah.
+    ![gambar2](SS/hasil11.png)
+12. Uji route artikel/ubah sesuai implementasi.
+    ![gambar](SS/hasil12.png)
+14. Akses route yang tidak terdaftar `/admin/rahasia`; aplikasi seharusnya menampilkan halaman 404.
+    ![gambar](SS/hasil17.png)
+
 
 ## Penempatan Screenshot
 Simpan bukti praktikum pada folder `Screenshot/`. Daftar screenshot yang disarankan tersedia pada `Screenshot/README.md`. Tempelkan screenshot asli hasil pengerjaan sendiri; jangan menggunakan gambar contoh sebagai bukti hasil.
@@ -113,3 +120,8 @@ Dokumen lengkap tersedia pada **`Laporan_Praktikum_10_PHP_OOP.docx`**. Dokumen b
 5. Unggah README, laporan, dan file project praktikum yang diperlukan.
 6. Lakukan commit hasil pekerjaan.
 7. Salin URL repository untuk dikirim melalui e-learning eCampus.
+
+## kesimpulan 
+Berdasarkan praktikum PHP Object-Oriented Programming (OOP), dapat disimpulkan bahwa OOP merupakan konsep pemrograman yang menggunakan class dan object untuk membuat program lebih terstruktur, rapi, dan mudah dikembangkan.
+Melalui praktikum ini, saya mempelajari penggunaan class, object, property, method, constructor, visibility, encapsulation, inheritance, dan polymorphism. Saya juga memahami bagaimana menerapkan konsep pewarisan, melindungi data menggunakan private, serta mengakses dan mengubah data melalui getter dan setter.
+Dengan adanya praktikum ini, saya menjadi lebih memahami cara kerja pemrograman berbasis objek dalam PHP dan mengetahui manfaat penerapannya dalam pembuatan aplikasi web agar kode program lebih mudah dikelola, digunakan kembali, dan dikembangkan.
